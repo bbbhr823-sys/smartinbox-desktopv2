@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SmartInbox</title>
+    <!-- Fallback only: the Tauri window loads https://smartinbox.me directly
+         (see src-tauri/tauri.conf.json). If this bundled page is ever shown,
+         send the user to the live site. -->
+    <meta http-equiv="refresh" content="0; url=https://smartinbox.me" />
+    <style>
+      body { margin: 0; min-height: 100vh; display: grid; place-items: center;
+             background: #241b31; color: #f2ede4;
+             font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+      a { color: #c9b8ff; }
+    </style>
+  </head>
+  <body>
+    <p>Opening <a href="https://smartinbox.me">smartinbox.me</a>…</p>
+    <script>window.location.replace("https://smartinbox.me");</script>
+  </body>
+</html>
