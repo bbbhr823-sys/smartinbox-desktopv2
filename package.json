@@ -1,0 +1,1 @@
+{"description":"SmartInbox desktop app (Tauri v2) — native window for https://smartinbox.me","devDependencies":{"@tauri-apps/cli":"^2"},"name":"smartinbox-desktop","private":true,"scripts":{"build":"tauri build","dev":"tauri dev","tauri":"tauri"},"version":"0.1.0"}
